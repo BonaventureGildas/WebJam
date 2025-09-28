@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traditions Togo & Ghana</title>
+    <link rel="stylesheet" href="WebJam.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #101820 0%, #000c1a 100%);
+            color: #fff;
+        }
+        header {
+            background: linear-gradient(90deg, #000c1a 0%, #101820 100%);
+            color: #fff;
+        }
+        .header-title {
+            color: #3a7bd5;
+        }
+        nav a {
+            background: #fff;
+            color: #3a7bd5;
+            border: 2px solid #3a7bd5;
+            margin-left: 0.5rem;
+            border-radius: 10px;
+            padding: 0.5rem 1rem;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: background 0.3s, color 0.3s, border 0.3s;
+        }
+        nav a.tab-active {
+            background: #3a7bd5;
+            color: #fff;
+            border-bottom: 3px solid #fff;
+        }
+        nav a:hover {
+            background: #3a7bd5;
+            color: #fff;
+            border-color: #fff;
+        }
+        .gallery-images {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        .gallery-img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+            transition: transform 0.4s cubic-bezier(.68,-0.55,.27,1.55), box-shadow 0.3s;
+            cursor: pointer;
+        }
+        .gallery-img:hover {
+            transform: translateY(-18px) scale(1.07);
+            box-shadow: 0 8px 24px rgba(58,123,213,0.25);
+        }
+        .gallery-placeholder {
+            border: 2px dashed #0074D9;
+            border-radius: 12px;
+            min-height: 120px;
+            margin: 1rem 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0074D9;
+            font-size: 1.2rem;
+            background: #101820;
+        }
+        h2, h3, h4 {
+            color: #0074D9;
+        }
+        section {
+            background: rgba(0,0,0,0.7);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .drapeau {
+            width: 500px;
+            height: 250px;
+            display: inline-block;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-title" id="anime">Bienvenu · Welcome</div>
+        <nav>
+            <a href="#acceuil" id="tab-acceuil" class="tab-active">Accueil</a>
+            <a href="#togo" id="tab-togo" class="flag-togo">Togo</a>
+            <a href="#ghana" id="tab-ghana" class="flag-ghana">Ghana</a>
+        </nav>
+    </header>
+    <main>
+        <section id="content-acceuil">
+            <h4 class="contener">Découvrir la tradition togolaise et ghanéenne par les images</h4>
+            <p style="text-align:center; font-size:1.2rem; color:#fff;">Bienvenue sur la plateforme dédiée à la découverte des cultures, musiques, nourritures et festivals du Togo et du Ghana par les images.</p>
+        </section>
+        <section id="content-togo" style="display:none;">
+            <h2>Togo</h2>
+            <div class="gallery-images">
+                <img src="im2.jpg" alt="Togo 1" class="drapeau">
+            </div>
+
+            <h3>Nourriture</h3>
+            <div class="gallery-images">
+                <img src="pt1.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt2.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt3.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt4.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt5.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt6.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt7.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt8.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt9.jpg" alt="Plat Togo" class="gallery-img">
+                <img src="pt10.jpg" alt="Plat Togo" class="gallery-img">
+            </div>
+            <div class="gallery-placeholder">Plats togolais</div>
+            <h3>Musique</h3>
+            <div class="gallery-images">
+                <img src="im7.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="im6.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="im8.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="dt1.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="dt2.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="dt3.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="dt4.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="dt6.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="dt7.jpg" alt="Musique Togo" class="gallery-img">
+                <img src="im12.jpg" alt="Musique Togo" class="gallery-img">
+            </div>
+            <div class="gallery-placeholder">Musique togolais</div>
+            <h3>Festivals</h3>
+            <div class="gallery-images">
+                <img src="pht1.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht2.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht3.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht5.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht6.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht7.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht8.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht9.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht4.jpg" alt="Festival Togo" class="gallery-img">
+                <img src="pht10.jpg" alt="Festival Togo" class="gallery-img">
+            </div>
+            <div class="gallery-placeholder">Festivals</div>
+        </section>
+        <section id="content-ghana" style="display:none;">
+            <h2>Ghana</h2>
+            <div class="gallery-images">
+                <img src="dpg.jpg" alt="Ghana 1" class="drapeau">
+            </div>
+            <h3>Nourriture</h3>
+            <div class="gallery-images">
+                <img src="pg.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg2.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg3.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg4.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg5.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg6.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg7.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg8.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg9.jpg" alt="musique ghana" class="gallery-img">
+                <img src="pg10.jpg" alt="musique ghana" class="gallery-img">
+            </div>
+            <div class="gallery-placeholder">Plats ghanéens</div>
+            <h3>Musique</h3>
+            <div class="gallery-images">
+                <img src="img1.jpg" alt="musique ghana" class="gallery-img">
+                <img src="img2.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg1.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg2.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg3.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg4.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg5.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg6.jpg" alt="musique ghana" class="gallery-img">
+                <img src="dg7.jpg" alt="musique ghana" class="gallery-img">
+                <img src="img3.jpg" alt="musique ghana" class="gallery-img">
+            </div>
+            <div class="gallery-placeholder">Musique ghanéens </div>
+            <h3>Festivals</h3>
+            <div class="gallery-images">
+                <img src="phg.jpg" alt="festivals ghana" class="gallery-img">
+             <img src="img5.jpg" alt="festivals ghana" class="gallery-img">
+              <img src="img6.jpg" alt="festivals ghana" class="gallery-img">
+               <img src="img7.jpg" alt="festivals ghana" class="gallery-img">
+                <img src="img8.jpg" alt="festivals ghana" class="gallery-img">
+                 <img src="img9.jpg" alt="festivals ghana" class="gallery-img">
+                  <img src="phg2.jpg" alt="festivals ghana" class="gallery-img">
+                   <img src="img11.jpg" alt="festivals ghana" class="gallery-img">
+                    <img src="img12.jpg" alt="festivals ghana" class="gallery-img">
+                     <img src="phg3.jpg" alt="festivals ghana" class="gallery-img">
+            </div>
+            <div class="gallery-placeholder">Festivals</div>
+            
+        </section>
+    </main>
+    <script>
+        
+        const tabs = [
+            { btn: document.getElementById('tab-acceuil'), content: document.getElementById('content-acceuil') },
+            { btn: document.getElementById('tab-togo'), content: document.getElementById('content-togo') },
+            { btn: document.getElementById('tab-ghana'), content: document.getElementById('content-ghana') }
+        ];
+        tabs.forEach(({btn}, idx) => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                tabs.forEach(({btn,content}, i) => {
+                    btn.classList.remove('tab-active');
+                    content.style.display = 'none';
+                });
+                btn.classList.add('tab-active');
+                tabs[idx].content.style.display = '';
+            });
+        });
+    </script>
+</body>
+</html>

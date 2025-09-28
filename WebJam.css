@@ -1,0 +1,99 @@
+ #anime {
+  overflow: hidden; 
+  white-space: nowrap; 
+  margin: 0 auto; 
+  letter-spacing: .15em; 
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
+}
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+.contener{
+    color: aquamarine;
+    text-align: center;
+    font-size: xx-large;
+    margin-top: 15%;
+}
+/* Nouveau style header moderne */
+header {
+    width: 100%;
+    background: linear-gradient(90deg, #2d2d2d 0%, #2d2d2d 100%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    position: relative;
+    animation: fadeInDown 1s;
+}
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+header .header-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2d2d2d;
+    letter-spacing: 2px;
+    font-family: "Libre Baskerville", serif;
+}
+
+header nav {
+    display: flex;
+    gap: 1.5rem;
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+header nav a {
+    text-decoration: none;
+    color: #fff;
+    background: #3498db;
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 500;
+    font-style: italic;
+    font-size: x-large;
+    transition: background 0.3s, transform 0.3s, color 0.3s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+header nav a:hover {
+    background: #2d2d2d;
+    color: #fff !important;
+    transform: scale(1.08);
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-weight: bold;
+}
+header nav a:active {
+    color: #3498db !important;
+}
+header nav a:visited {
+    color: #8e44ad !important;
+}
+h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 10rem;
+    font-size: xx-large; ;
+    background-color: black;
+    border: 2px solid aqua ;
+    border-radius: 10%;
+    padding: 1rem;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3)  !important;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 7rem;
+
+}
+div p{
+    font-family: "merriweather", serif;
+    text-align: justify;
+    margin-top: 2rem;
+    font-size: larger;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}

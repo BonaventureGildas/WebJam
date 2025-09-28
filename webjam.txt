@@ -1,0 +1,154 @@
+ #anime {
+  overflow: hidden; 
+  white-space: nowrap; 
+  margin: 0 auto; 
+  letter-spacing: .15em; 
+  animation: 
+    typing 3.5s steps(40, end),
+    blink-caret .75s step-end infinite;
+}
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+.contener{
+    color: aquamarine;
+    text-align: center;
+    font-size: xx-large;
+    margin-top: 15%;
+}
+/* Nouveau style header moderne */
+header {
+    width: 100%;
+    background: linear-gradient(90deg, #2d2d2d 0%, #2d2d2d 100%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    position: relative;
+    animation: fadeInDown 1s;
+}
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+header .header-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2d2d2d;
+    letter-spacing: 2px;
+    font-family: "Libre Baskerville", serif;
+}
+
+header nav {
+    display: flex;
+    gap: 1.5rem;
+    position: absolute;
+    right: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+header nav a {
+    text-decoration: none;
+    color: #fff;
+    background: #e67e22;
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 500;
+    font-style: italic;
+    font-size: x-large;
+    transition: background 0.3s, transform 0.3s, color 0.3s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+header nav a:hover {
+    background: #f39c12;
+    color: #fff !important;
+    transform: scale(1.08);
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-weight: bold;
+}
+header nav a:active {
+    color: #3498db !important;
+}
+header nav a:visited {
+    color: #8e44ad !important;
+}
+h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 10rem;
+    font-size: xx-large; ;
+    background-color: black;
+    border: 2px solid aqua ;
+    border-radius: 10%;
+    padding: 1rem;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3)  !important;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 7rem;
+
+}
+div p{
+    font-family: "merriweather", serif;
+    text-align: justify;
+    margin-top: 2rem;
+    font-size: larger;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+
+
+
+Html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="webJam.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Projet webJam </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark text-white">
+   <header >
+        <h1 id="anime">Bienvenue sur la plateforme</h1>
+        <nav class="d-flex justify-content-end">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="#acceuil">Acceuil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#togo">togo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ghana">ghana</a></li>
+                </ul>
+        </nav>
+   </header> 
+
+        <h4 class="contener" >Découvrir la tradition togolaise et ghanéenne</h4>
+        <div class="container text-center">
+            <div class="row">
+                <div class="col">
+                    <img src="im2.jpg" class="img-fluid rounded-circle" alt="Image Togo">
+                    <h2>Togo</h2>
+                    <p id="togo">Le Togo est un pays d'Afrique de l'Ouest connu pour sa diversité culturelle et ses traditions riches. La musique et la danse jouent un rôle central dans la vie quotidienne des Togolais, avec des instruments traditionnels tels que le tambour et le balafon. Les cérémonies et les festivals, comme le Festival des Masques, sont des moments importants où les communautés se rassemblent pour célébrer leur héritage culturel. La cuisine togolaise, avec des plats comme le fufu et le poulet yassa, reflète également cette diversité culturelle.</p>
+                </div>
+                <div class="col">
+                    <img src="im4.jpg" class="img-fluid rounded-circle" alt="Image Ghana">
+                    <h2>Ghana</h2>
+                    <p id="ghana">Le Ghana est un pays d'Afrique de l'Ouest réputé pour sa riche histoire et ses traditions culturelles vibrantes. La musique ghanéenne, notamment le highlife et l'afrobeat,est célèbre dans toute l'Afrique et au-delà. Les festivals traditionnels, tels que le Festival Homowo, sont des événements majeurs qui mettent en valeur la culture ghanéenne à travers la danse, la musique et les rituels. La cuisine ghanéenne, avec des plats emblématiques comme le jollof rice et le banku, est également un aspect important de la culture locale.</p>
+                </div>
+            </div>
+            <section>
+                <div>
+                    
+                </div>
+            </section>
+</body>
+</html>
